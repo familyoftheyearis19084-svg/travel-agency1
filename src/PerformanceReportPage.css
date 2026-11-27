@@ -1,0 +1,155 @@
+.app-shell:has(.performance-report-page) { min-width: 360px; background: #f7f8fa; }
+.app-shell:has(.performance-report-page) > .sidebar { flex: 0 0 194px; width: 194px; height: 100vh; padding: 11px 9px 0; background: linear-gradient(180deg, #191a1e 0%, #18191d 68%, #74101a 100%); }
+.app-shell:has(.performance-report-page) .brand { min-height: 57px; padding: 0 5px 10px; }
+.app-shell:has(.performance-report-page) .brand__mark { width: 27px; height: 27px; background: transparent; color: #ef1725; }
+.app-shell:has(.performance-report-page) .brand__name { font-size: 15px; }
+.app-shell:has(.performance-report-page) .brand__name small { display: inline-block; margin: 5px 0 0; padding: 3px 8px; border-radius: 12px; color: #fff; background: #57232a; font-size: 11px; }
+.app-shell:has(.performance-report-page) .sidebar__nav { padding-top: 9px; }
+.app-shell:has(.performance-report-page) .app-shell__main { display: flex; min-height: 100vh; flex-direction: column; }
+.app-shell:has(.performance-report-page) .app-shell__main > main { flex: 1; padding: 0 12px 14px; background: #f7f8fa; }
+.performance-topbar { flex: 0 0 45px; }
+.performance-report-page { position: relative; width: 100%; max-width: 1600px; margin: 0 auto; }
+.performance-heading { position: relative; display: flex; min-height: 75px; align-items: center; justify-content: space-between; overflow: hidden; }
+.performance-heading::after { position: absolute; z-index: 0; top: -34px; right: -15px; width: 43%; height: 130px; border-bottom: 4px solid #d71925; border-radius: 0 0 50% 50%; background: radial-gradient(ellipse at 75% 30%, rgb(222 229 242 / 62%), transparent 58%); content: ""; pointer-events: none; }
+.performance-breadcrumb { display: flex; min-height: 22px; align-items: center; gap: 7px; color: #444954; font-size: 11px; }
+.performance-breadcrumb a { display: inline-flex; color: #d71925; }
+.performance-breadcrumb b { color: #292c32; font-weight: 650; }
+.performance-title { position: relative; z-index: 1; display: flex; align-items: center; gap: 10px; color: #d71925; }
+.performance-title > svg { flex: 0 0 auto; }
+.performance-title h1 { margin: 0; color: #17191d; font-size: 19px; font-weight: 760; letter-spacing: -.4px; line-height: 1.2; }
+.performance-title p { margin: 3px 0 0; color: #354d91; font-size: 11px; }
+.performance-tabs-row { position: relative; z-index: 1; display: flex; align-items: center; gap: 7px; margin-bottom: 9px; }
+.performance-tabs { display: grid; min-width: 0; flex: 1; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 6px; }
+.performance-tabs button { display: flex; min-width: 0; min-height: 35px; align-items: center; justify-content: center; gap: 5px; padding: 0 6px; border: 1px solid #e0e3e8; border-radius: 7px; color: #30343b; background: #fff; box-shadow: 0 2px 4px rgb(20 27 36 / 5%); font-size: 11px; font-weight: 700; white-space: nowrap; cursor: pointer; }
+.performance-tabs button:hover { border-color: #e6a3a8; background: #fffafa; }
+.performance-tabs button.is-active { border-color: #d71925; color: #fff; background: #cf101d; box-shadow: 0 3px 7px rgb(215 25 37 / 20%); }
+.performance-date-filter { position: relative; display: flex; min-width: 190px; height: 35px; align-items: center; gap: 5px; padding: 0 7px; border: 1px solid #dfe2e7; border-radius: 7px; color: #3e444d; background: #fff; box-shadow: 0 2px 4px rgb(20 27 36 / 5%); }
+.performance-date-filter > svg:first-child { color: #d71925; flex: 0 0 auto; }
+.performance-date-filter select { width: 100%; min-width: 0; border: 0; outline: 0; color: #30343b; background: transparent; font: inherit; font-size: 11px; font-weight: 650; appearance: none; }
+.performance-date-filter > svg:last-child { flex: 0 0 auto; pointer-events: none; }
+.performance-kpis { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px; margin-bottom: 9px; }
+.performance-kpis > article { position: relative; display: flex; min-width: 0; min-height: 70px; align-items: center; gap: 8px; padding: 8px; border: 1px solid #e4e6ea; border-radius: 8px; background: #fff; box-shadow: 0 2px 6px rgb(20 27 36 / 6%); }
+.perf-kpi-icon { display: grid; width: 40px; height: 40px; flex: 0 0 40px; place-items: center; border-radius: 8px; }
+.perf-kpi-icon.revenue { color: #d71925; background: #fff0f1; }
+.perf-kpi-icon.approved { color: #169144; background: #e6f9e9; }
+.perf-kpi-icon.rejected { color: #e6222e; background: #ffe8e9; }
+.perf-kpi-icon.processing { color: #ed850c; background: #fff3dc; }
+.perf-kpi-icon.target { color: #7e39cf; background: #f3eaff; }
+.performance-kpis > article > div { display: grid; min-width: 0; gap: 4px; }
+.performance-kpis > article > div b { overflow: hidden; color: #17191d; font-size: clamp(11px, 1.25vw, 15px); font-weight: 800; letter-spacing: -.3px; text-overflow: ellipsis; white-space: nowrap; }
+.performance-kpis > article > div small { color: #323740; font-size: 11px; font-weight: 650; white-space: nowrap; }
+.performance-kpis em { position: absolute; right: 7px; bottom: 6px; display: inline-flex; align-items: center; gap: 2px; padding: 3px 6px; border-radius: 6px; font-size: 11px; font-style: normal; font-weight: 750; }
+.performance-kpis em.up { color: #147037; background: #e2f8e6; }
+.performance-kpis em.down { color: #b51c25; background: #ffe6e7; }
+.performance-grid { display: grid; gap: 8px; margin-bottom: 8px; }
+.performance-grid-primary { grid-template-columns: 1.18fr 1fr 1.06fr; }
+.performance-grid-secondary { grid-template-columns: 1.16fr 1.02fr 1fr; }
+.performance-card { min-width: 0; overflow: hidden; padding: 8px 9px; border: 1px solid #e2e4e8; border-radius: 8px; background: #fff; box-shadow: 0 2px 6px rgb(20 27 36 / 6%); }
+.performance-card > header { display: flex; min-height: 20px; align-items: center; justify-content: space-between; gap: 6px; margin-bottom: 6px; }
+.performance-card > header > div { display: flex; min-width: 0; align-items: center; gap: 6px; }
+.performance-card > header > div > svg { flex: 0 0 auto; color: #d71925; }
+.performance-card > header h2 { overflow: hidden; margin: 0; color: #202329; font-size: 11px; font-weight: 750; text-overflow: ellipsis; white-space: nowrap; }
+.performance-card > header > button { border: 0; color: #d71925; background: transparent; font-size: 11px; font-weight: 700; text-decoration: underline; cursor: pointer; }
+.performance-revenue-chart { min-height: 138px; }
+.performance-chart-legend { display: flex; justify-content: flex-end; gap: 10px; margin-bottom: 3px; }
+.performance-chart-legend > span, .performance-target-legend > span { display: inline-flex; align-items: center; gap: 4px; color: #343943; font-size: 11px; }
+.performance-chart-legend i, .performance-target-legend i { width: 9px; height: 8px; border-radius: 3px; }
+.revenue-legend { background: #df101d; }
+.target-legend { border: 2px solid #262a31; border-radius: 50% !important; background: #fff; }
+.performance-revenue-body { display: flex; height: 118px; gap: 5px; }
+.performance-revenue-y { display: flex; width: 31px; flex: 0 0 31px; flex-direction: column; justify-content: space-between; padding-bottom: 16px; color: #343943; font-size: 11px; text-align: right; }
+.performance-revenue-plot { position: relative; min-width: 0; flex: 1; margin-bottom: 16px; }
+.performance-revenue-grid { position: absolute; inset: 0; background: repeating-linear-gradient(to bottom, #eceef1 0 1px, transparent 1px 20%); }
+.performance-revenue-bars { position: absolute; inset: 0; display: flex; align-items: flex-end; justify-content: space-around; gap: 5px; }
+.performance-revenue-bars > div { display: flex; height: 100%; flex: 1; flex-direction: column; align-items: center; justify-content: flex-end; }
+.performance-revenue-bars i { width: min(22px, 76%); min-height: 4px; background: linear-gradient(180deg, #f13940, #cc0d1a); }
+.performance-revenue-bars span { position: absolute; bottom: -16px; color: #424751; font-size: 11px; }
+.performance-revenue-bars > div:nth-child(1) span { left: 7%; }
+.performance-revenue-bars > div:nth-child(2) span { left: 24%; }
+.performance-revenue-bars > div:nth-child(3) span { left: 41%; }
+.performance-revenue-bars > div:nth-child(4) span { left: 58%; }
+.performance-revenue-bars > div:nth-child(5) span { left: 75%; }
+.performance-revenue-bars > div:nth-child(6) span { left: 92%; }
+.performance-revenue-plot svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.performance-app-chart { display: flex; min-height: 138px; align-items: center; justify-content: space-around; gap: 8px; }
+.performance-donut { position: relative; width: min(112px, 44%); flex: 0 0 auto; aspect-ratio: 1; border-radius: 50%; background: conic-gradient(#219c49 0 76%, #e11622 76% 82%, #ffbd36 82% 97%, #b8bdc4 97% 100%); }
+.performance-donut::after { position: absolute; inset: 19%; border-radius: 50%; background: #fff; content: ""; }
+.performance-donut > div { position: absolute; z-index: 1; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; }
+.performance-donut > div b { color: #17191d; font-size: 19px; }
+.performance-donut > div span { color: #353a43; font-size: 11px; }
+.performance-app-chart ul { display: grid; flex: 1; gap: 9px; margin: 0; padding: 0; list-style: none; }
+.performance-app-chart li { display: flex; align-items: center; gap: 5px; color: #30343b; font-size: 11px; white-space: nowrap; }
+.performance-app-chart li > i { width: 8px; height: 8px; flex: 0 0 auto; border-radius: 50%; }
+.performance-app-chart li > span { flex: 1; }
+.performance-app-chart li > b { font-size: 11px; }
+.app-approved { background: #219c49; }
+.app-rejected { background: #e11622; }
+.app-review { background: #ffbd36; }
+.app-pending { background: #b8bdc4; }
+.performance-services { display: grid; gap: 10px; padding: 8px 2px; }
+.performance-services > div { display: grid; grid-template-columns: 19px 74px minmax(0, 1fr) 28px; align-items: center; gap: 5px; }
+.performance-service-icon { display: grid; width: 18px; height: 18px; place-items: center; color: #e11b27; }
+.performance-service-icon.study { color: #d71925; }
+.performance-service-icon.work { color: #d71925; }
+.performance-service-icon.tour { color: #d71925; }
+.performance-service-icon.umrah { color: #d71925; }
+.performance-services b { color: #30343b; font-size: 11px; }
+.performance-service-track { height: 9px; overflow: hidden; border-radius: 7px; background: #e6e8ed; }
+.performance-service-track i { display: block; height: 100%; border-radius: inherit; background: linear-gradient(90deg, #ef3b42, #c90d1a); }
+.performance-services strong { color: #30343b; font-size: 11px; text-align: right; }
+.performance-table-scroll { width: 100%; overflow-x: auto; }
+.performance-table { width: 100%; border-collapse: collapse; text-align: left; }
+.performance-table th { height: 25px; padding: 0 3px; border-bottom: 1px solid #e8eaed; color: #30343b; font-size: 11px; font-weight: 750; white-space: nowrap; }
+.performance-table td { height: 28px; padding: 0 3px; border-bottom: 1px solid #f0f1f3; color: #30343b; font-size: 11px; white-space: nowrap; }
+.performance-table tbody tr:last-child td { border-bottom: 0; }
+.performance-table th:not(:nth-child(2)), .performance-table td:not(:nth-child(2)) { text-align: center; }
+.staff-performance-table td:nth-child(2) { display: flex; align-items: center; gap: 5px; }
+.staff-performance-table .avatar { width: 19px; height: 19px; font-size: 11px; }
+.performance-rate { display: inline-block; min-width: 37px; padding: 3px 6px; border-radius: 8px; color: #147037; background: #e0f9e5; font-size: 11px; font-weight: 700; }
+.branch-performance-table { min-width: 310px; }
+.branch-performance-table th:not(:first-child), .branch-performance-table td:not(:first-child) { text-align: right; }
+.branch-performance-table td:first-child svg { margin-right: 4px; color: #d71925; vertical-align: middle; }
+.performance-growth { display: inline-flex; align-items: center; gap: 2px; padding: 3px 5px; border-radius: 7px; color: #147037; background: #e2f8e6; font-size: 11px; font-weight: 700; }
+.performance-target-chart { position: relative; min-height: 146px; padding: 18px 2px 0 24px; }
+.performance-target-legend { position: absolute; top: 0; right: 3px; display: flex; gap: 8px; }
+.performance-target-legend span:first-child i { background: #bfc2c8; }
+.performance-target-legend span:last-child i { background: #df101d; }
+.target-chart-grid { position: absolute; inset: 24px 2px 26px 0; display: flex; flex-direction: column; justify-content: space-between; color: #555b65; font-size: 11px; }
+.target-chart-groups { position: relative; display: grid; height: 122px; grid-template-columns: repeat(3, 1fr); align-items: end; gap: 10px; padding-left: 8px; background: repeating-linear-gradient(to bottom, transparent 0 calc(20% - 1px), #eceef1 calc(20% - 1px) 20%); }
+.target-chart-groups > div { display: grid; height: 100%; grid-template-rows: 1fr auto; justify-items: center; gap: 5px; }
+.target-bars { display: flex; width: 100%; height: 100%; align-items: flex-end; justify-content: center; gap: 4px; }
+.target-bars > span { position: relative; width: min(25px, 38%); min-height: 5px; border-radius: 3px 3px 0 0; }
+.target-bars > span b { position: absolute; top: -13px; left: 50%; color: #252930; font-size: 11px; font-weight: 700; transform: translateX(-50%); }
+.target-bar { background: linear-gradient(180deg, #c9cbd0, #9da1a7); }
+.achieved-bar { background: linear-gradient(180deg, #f13940, #cc0d1a); }
+.target-chart-groups small { color: #30343b; font-size: 11px; text-align: center; white-space: nowrap; }
+.performance-detail-grid { display: grid; grid-template-columns: 1.3fr 1fr; align-items: start; gap: 9px; }
+.performance-detail-grid > .performance-card { min-height: 210px; }
+.performance-overview-metrics { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; padding: 5px 1px; }
+.performance-overview-metrics article { display: grid; min-height: 72px; align-content: center; gap: 5px; padding: 9px; border: 1px solid #eceef1; border-radius: 7px; background: #fff; box-shadow: 0 1px 4px rgb(20 27 36 / 5%); }
+.performance-overview-metrics b { color: #17191d; font-size: 17px; font-weight: 800; }
+.performance-overview-metrics span { color: #515761; font-size: 11px; }
+@media (max-width: 1200px) {
+  .performance-heading { min-height: 69px; }
+  .performance-tabs-row { align-items: stretch; flex-direction: column; }
+  .performance-date-filter { align-self: flex-end; }
+  .performance-kpis { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .performance-grid-primary, .performance-grid-secondary { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .performance-detail-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 850px) {
+  .app-shell:has(.performance-report-page) > .sidebar { position: fixed; z-index: var(--layer-overlay); left: -245px; width: 230px; transition: left .2s; }
+  .app-shell:has(.performance-report-page) > .sidebar.workspace-sidebar-open { left: 0; }
+  .app-shell:has(.performance-report-page) .workspace-sidebar-close { position: absolute; z-index: 1; top: 16px; right: 12px; display: grid; width: 28px; height: 28px; place-items: center; border: 0; border-radius: 6px; color: #e7e7e9; background: rgb(255 255 255 / 8%); }
+  .performance-topbar .client-top-select, .performance-topbar .client-help, .performance-topbar .client-top-divider, .performance-topbar .client-user > span:nth-child(2), .performance-topbar .client-user > svg { display: none; }
+  .performance-topbar .client-mobile-menu { display: grid; width: 28px; height: 30px; place-items: center; border: 0; color: #414751; background: transparent; }
+  .performance-topbar .client-global-search { width: auto; flex: 1; }
+  .performance-grid-primary, .performance-grid-secondary { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 600px) {
+  .performance-tabs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .performance-tabs button:last-child { grid-column: span 2; }
+  .performance-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .performance-grid-primary, .performance-grid-secondary, .performance-detail-grid { grid-template-columns: 1fr; }
+  .performance-heading::after { width: 70%; }
+}
