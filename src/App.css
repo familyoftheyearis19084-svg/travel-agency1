@@ -25,7 +25,7 @@
 .sidebar-item__chevron.is-expanded { transform: rotate(90deg); color: #fff; }
 .sidebar-submenu { max-height: 0; overflow: hidden; opacity: 0; transition: max-height .22s ease, opacity .18s ease; }
 .sidebar-submenu.is-expanded { max-height: 320px; opacity: 1; }
-.sidebar-submenu__items { display: grid; gap: 2px; margin: 1px 0 5px 20px; padding: 2px 0 2px 13px; border-left: 1px solid rgb(255 255 255 / 16%); }
+.sidebar-submenu__items { display: grid; grid-template-columns: minmax(0, 1fr); gap: 2px; margin: 1px 0 5px 8px; padding: 2px 0; }
 .sidebar-subitem { display: flex; min-height: 29px; width: 100%; align-items: center; gap: 7px; padding: 5px 9px; border: 0; border-radius: 6px; color: #c9cbd0; background: transparent; text-align: left; font-size: 11px; line-height: 1.3; transition: background .15s, color .15s; cursor: pointer; }
 .sidebar-subitem > svg { flex: 0 0 auto; color: #c9cbd0; }
 .sidebar-subitem > span { min-width: 0; }
@@ -34,6 +34,17 @@
 .sidebar-subitem.is-active { color: #fff; background: rgb(205 14 27 / 48%); font-weight: 650; }
 .sidebar-subitem.is-active > svg { color: #fff; }
 .sidebar__footer { padding: 10px 0 0; border-top: 1px solid rgb(255 255 255 / 9%); }
+.app-quick-links { display: flex; width: 100%; min-height: 36px; flex-wrap: nowrap; align-items: center; gap: 6px; overflow-x: hidden; padding: 4px 16px; border-bottom: 1px solid #e7e9ed; background: #fff; scrollbar-width: none; }
+.app-quick-links::-webkit-scrollbar { display: none; }
+.app-quick-links__heading { flex: 0 0 auto; margin-right: 3px; color: #747a84; font-size: 10px; font-weight: 750; letter-spacing: .04em; text-transform: uppercase; }
+.app-quick-links__link { display: inline-flex; min-width: 0; min-height: 25px; flex: 1 1 0; align-items: center; justify-content: center; gap: 6px; padding: 3px 7px; border: 1px solid #e2e5e9; border-radius: 6px; color: #414650; background: #fff; font: inherit; font-size: 10px; text-align: left; text-decoration: none; white-space: nowrap; cursor: pointer; }
+.app-quick-links__link:hover { border-color: #d3a0a4; color: #b9111b; background: #fff8f8; }
+.app-quick-links__link > svg { color: #777d87; }
+.app-quick-links__link:hover > svg { color: #b9111b; }
+@media (max-width: 640px) {
+  .app-quick-links { overflow-x: auto; }
+  .app-quick-links__link { flex: 0 0 auto; }
+}
 .topbar { position: sticky; z-index: var(--layer-header); top: 0; display: flex; height: var(--header-height); align-items: center; gap: 15px; padding: 0 22px; border-bottom: 1px solid var(--color-border); background: rgb(255 255 255 / 96%); }
 .topbar__spacer { flex: 1; }
 .topbar__search { display: flex; width: min(390px, 42vw); height: 35px; align-items: center; gap: 8px; padding: 0 10px; border: 1px solid var(--color-border); border-radius: 7px; color: var(--color-muted); background: #fff; }
@@ -426,9 +437,6 @@
   .app-shell:has(.case-page) .workspace-sidebar-nav .sidebar-item { height: 34px; gap: 9px; margin: 1px 0; padding: 0 9px; border-radius: 8px; font-size: 11px; }
   .app-shell:has(.case-page) .workspace-sidebar-nav .sidebar-item.is-active { background: linear-gradient(100deg, #d51a25, #b9111b); }
   .app-shell:has(.case-page) .workspace-sidebar-close { display: none; }
-  .app-shell:has(.case-page) .sidebar__footer { position: relative; height: 218px; flex: 0 0 218px; overflow: hidden; margin: 0 -9px; padding: 0; border: 0; background: linear-gradient(180deg, transparent, rgb(145 16 28 / 48%)); }
-  .app-shell:has(.case-page) .sidebar__footer > .sidebar-art { position: absolute; inset: auto 0 0; color: #e7d0d1; }
-  .sidebar-art svg { display: block; width: 100%; height: auto; }
   .app-shell:has(.case-page) .app-shell__main { display: flex; min-height: 100vh; flex-direction: column; }
   .app-shell:has(.case-page) .app-shell__main > main { flex: 1; padding: 0 16px 55px; background: #fff; }
   .case-topbar { position: sticky; z-index: var(--layer-header); top: 0; display: flex; height: 45px; flex: 0 0 45px; align-items: center; gap: 15px; padding: 0 14px; border-bottom: 1px solid #e6e7ea; background: rgb(255 255 255 / 97%); }

@@ -6,15 +6,16 @@ import {
   MoreHorizontal, Plane, Search, Settings, ShieldCheck, SlidersHorizontal, Upload,
   UserRound, X, type LucideIcon,
 } from 'lucide-react'
+import { FrequentPageLinks } from './FrequentPageLinks'
 
 export type Tone = 'success' | 'warning' | 'danger' | 'info' | 'neutral'
 type StateProps = { disabled?: boolean; loading?: boolean; error?: string; success?: string; className?: string }
 
 export function AppShell({ sidebar, topbar, children, collapsed = false }: { sidebar: ReactNode; topbar: ReactNode; children: ReactNode; collapsed?: boolean }) {
-  return <div className={`app-shell${collapsed ? ' app-shell--collapsed' : ''}`}>{sidebar}<div className="app-shell__main">{topbar}<main>{children}</main></div></div>
+  return <div className={`app-shell${collapsed ? ' app-shell--collapsed' : ''}`}>{sidebar}<div className="app-shell__main">{topbar}<FrequentPageLinks /><main>{children}</main></div></div>
 }
 export function Sidebar({ children, footer, collapsed = false, className = '' }: { children: ReactNode; footer?: ReactNode; collapsed?: boolean; className?: string }) {
-  return <aside className={`sidebar${collapsed ? ' sidebar--collapsed' : ''}${className ? ` ${className}` : ''}`}><a className="brand" href="/design-system" aria-label="VisaERP Cloud home"><span className="brand__mark"><Plane size={23} /></span><span className="brand__name">VisaERP <b>Cloud</b><small>Multi-Tenant SaaS</small></span></a><nav className="sidebar__nav">{children}</nav>{footer && <div className="sidebar__footer">{footer}</div>}</aside>
+  return <aside className={`sidebar${collapsed ? ' sidebar--collapsed' : ''}${className ? ` ${className}` : ''}`}><a className="brand" href="/design-system" aria-label="VisaERP Cloud home"><span className="brand__mark"><Plane size={23} /></span><span className="brand__name">VisaERP <b>Cloud</b></span></a><nav className="sidebar__nav">{children}</nav>{footer && <div className="sidebar__footer">{footer}</div>}</aside>
 }
 export function SidebarGroup({ label, children }: { label: string; children: ReactNode }) {
   return <section className="sidebar-group"><div className="sidebar-group__label">{label}</div>{children}</section>
