@@ -43,6 +43,7 @@ const PaymentsPage = lazy(() => import('./PaymentsPage'))
 const ServicePackagesPage = lazy(() => import('./ServicePackagesPage'))
 const ServiceRatesPage = lazy(() => import('./ServiceRatesPage'))
 const AddServicePage = lazy(() => import('./AddServicePage'))
+const ServiceCategoriesPage = lazy(() => import('./ServiceCategoriesPage'))
 const ExecutiveDashboardPage = lazy(() => import('./ExecutiveDashboardPage'))
 const PerformanceReportPage = lazy(() => import('./PerformanceReportPage'))
 const GeneralSettingsPage = lazy(() => import('./GeneralSettingsPage'))
@@ -261,6 +262,8 @@ function App() {
         ? 'VisaERP Cloud · Services · Service Rates'
       : path === '/services/add'
         ? 'VisaERP Cloud · Services · Add Service'
+      : path === '/services/categories'
+        ? 'VisaERP Cloud · Services · Categories'
       : path === '/reports/executive-dashboard'
         ? 'VisaERP Cloud · Reports · Executive Dashboard'
       : path === '/reports/performance'
@@ -297,6 +300,7 @@ function App() {
   if (path === '/services/packages') return <Suspense fallback={<div className="app-route-loading"><LoadingSkeleton rows={4} /></div>}><ServicePackagesPage /></Suspense>
   if (path === '/services/rates') return <Suspense fallback={<div className="app-route-loading"><LoadingSkeleton rows={4} /></div>}><ServiceRatesPage /></Suspense>
   if (path === '/services/add') return <Suspense fallback={<div className="app-route-loading"><LoadingSkeleton rows={4} /></div>}><AddServicePage /></Suspense>
+  if (path === '/services/categories') return <Suspense fallback={<div className="app-route-loading"><LoadingSkeleton rows={4} /></div>}><ServiceCategoriesPage /></Suspense>
   if (path === '/reports/executive-dashboard') return <Suspense fallback={<div className="app-route-loading"><LoadingSkeleton rows={4} /></div>}><ExecutiveDashboardPage /></Suspense>
   if (path === '/reports/performance') return <Suspense fallback={<div className="app-route-loading"><LoadingSkeleton rows={4} /></div>}><PerformanceReportPage /></Suspense>
   if (path === '/reports/financial') return <Suspense fallback={<div className="app-route-loading"><LoadingSkeleton rows={4} /></div>}><FinancialReportPage /></Suspense>

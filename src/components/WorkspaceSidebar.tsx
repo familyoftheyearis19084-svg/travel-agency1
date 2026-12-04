@@ -15,7 +15,7 @@ export function WorkspaceSidebar({ active = 'Dashboard', open = false, onClose, 
   const decisionsRoute = path === '/applications/decisions'
   const invoiceRoute = path === '/billing/invoices'
   const paymentsRoute = path === '/billing/payments'
-  const servicesRoute = path === '/services/packages' || path === '/services/rates' || path === '/services/add'
+  const servicesRoute = path === '/services/packages' || path === '/services/rates' || path === '/services/add' || path === '/services/categories'
   const executiveDashboardRoute = path === '/reports/executive-dashboard'
   const performanceReportRoute = path === '/reports/performance'
   const financialReportRoute = path === '/reports/financial'
@@ -47,7 +47,7 @@ export function WorkspaceSidebar({ active = 'Dashboard', open = false, onClose, 
               : paymentsRoute
                 ? 'Payments'
                   : servicesRoute
-                    ? path === '/services/rates' ? 'Service Rates' : path === '/services/add' ? 'Add Service' : 'Service Packages'
+                    ? path === '/services/rates' ? 'Service Rates' : path === '/services/add' ? 'Add Service' : path === '/services/categories' ? 'Categories' : 'Service Packages'
                     : executiveDashboardRoute
                       ? 'Executive Dashboard'
                       : performanceReportRoute

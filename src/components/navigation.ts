@@ -56,7 +56,7 @@ export const workspaceNavigation: NavigationItem[] = [
     { label: 'Service Packages', href: '/services/packages', quickLink: true },
     { label: 'Service Rates', href: '/services/rates', quickLink: true },
     { label: 'Add Service', href: '/services/add', quickLink: true },
-    { label: 'Categories' },
+    { label: 'Categories', href: '/services/categories', quickLink: true },
   ] },
   { label: 'Billing', icon: WalletCards, children: [
     { label: 'Invoices', href: '/billing/invoices', quickLink: true },
